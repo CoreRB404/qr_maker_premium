@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f4" />
+    <meta name="description" content="Create polished, scan-ready QR codes with your logo in the center." />
+    <title>MarkQR — Branded QR codes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-qn2xtGVx.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B3wEc4fq.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="MarkQR home">
+          <span class="brand-mark" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span>mark<span>QR</span></span>
+        </a>
+        <div class="topbar-note"><span></span> Free · Private · No sign-up</div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="eyebrow"><span>✦</span> Make every scan feel like your brand</div>
+          <h1>Your link, dressed<br />for the <em>occasion.</em></h1>
+          <p>Create a polished QR code with your logo right in the center. Designed here, processed in your browser.</p>
+        </section>
+
+        <section class="studio" aria-label="QR code maker">
+          <div class="controls-panel">
+            <div class="section-heading">
+              <span class="step-number">01</span>
+              <div>
+                <h2>Add your content</h2>
+                <p>Choose what happens after the scan.</p>
+              </div>
+            </div>
+
+            <div class="type-tabs" role="tablist" aria-label="QR code content type">
+              <button class="type-tab active" type="button" data-type="url" role="tab" aria-selected="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a4 4 0 0 0 5.66.1l2.12-2.13a4 4 0 0 0-5.66-5.65l-1.21 1.2m1.89 3.68a4 4 0 0 0-5.66-.1l-2.12 2.13a4 4 0 0 0 5.66 5.65l1.2-1.2"/></svg>
+                URL
+              </button>
+              <button class="type-tab" type="button" data-type="text" role="tab" aria-selected="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h12M4 18h8"/></svg>
+                Text
+              </button>
+              <button class="type-tab" type="button" data-type="email" role="tab" aria-selected="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg>
+                Email
+              </button>
+            </div>
+
+            <div class="field-group" id="contentFields">
+              <label for="qrContent" id="contentLabel">Website address</label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a4 4 0 0 0 5.66.1l2.12-2.13a4 4 0 0 0-5.66-5.65l-1.21 1.2m1.89 3.68a4 4 0 0 0-5.66-.1l-2.12 2.13a4 4 0 0 0 5.66 5.65l1.2-1.2"/></svg>
+                <input id="qrContent" type="url" value="https://example.com" spellcheck="false" autocomplete="url" />
+              </div>
+              <span class="field-hint" id="contentHint">Paste the full link you want people to visit.</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="section-heading">
+              <span class="step-number coral">02</span>
+              <div>
+                <h2>Make it yours</h2>
+                <p>Add a logo and match your colors.</p>
+              </div>
+            </div>
+
+            <div class="logo-upload" id="dropZone">
+              <input id="logoInput" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" />
+              <div class="upload-icon" id="uploadIcon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14v5h14v-5"/></svg>
+              </div>
+              <div class="logo-thumb" id="logoThumb" hidden><img alt="Uploaded logo preview" /></div>
+              <div class="upload-copy">
+                <strong id="uploadTitle">Drop your logo here</strong>
+                <span id="uploadSubtitle">or click to browse · PNG, JPG, SVG</span>
+              </div>
+              <button class="remove-logo" id="removeLogo" type="button" hidden aria-label="Remove logo">×</button>
+            </div>
+
+            <div class="customize-grid">
+              <div class="control-block">
+                <label>QR color</label>
+                <div class="color-control">
+                  <input id="foregroundColor" type="color" value="#17211b" aria-label="QR color" />
+                  <input id="foregroundHex" type="text" value="#17211B" maxlength="7" aria-label="QR color hex value" />
+                </div>
+              </div>
+              <div class="control-block">
+                <label>Background</label>
+                <div class="color-control">
+                  <input id="backgroundColor" type="color" value="#ffffff" aria-label="Background color" />
+                  <input id="backgroundHex" type="text" value="#FFFFFF" maxlength="7" aria-label="Background color hex value" />
+                </div>
+              </div>
+              <div class="control-block slider-block">
+                <div class="label-row"><label for="logoSize">Logo size</label><output id="logoSizeValue">18%</output></div>
+                <input id="logoSize" type="range" min="12" max="24" value="18" />
+              </div>
+              <div class="control-block">
+                <label for="errorLevel">Scan strength</label>
+                <select id="errorLevel">
+                  <option value="H" selected>High — best for logos</option>
+                  <option value="Q">Balanced</option>
+                  <option value="M">Standard</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <aside class="preview-panel">
+            <div class="preview-head">
+              <div>
+                <span class="status-dot"></span>
+                Live preview
+              </div>
+              <span id="sizeLabel">1024 × 1024 px</span>
+            </div>
+
+            <div class="canvas-stage">
+              <div class="qr-frame" id="qrFrame">
+                <canvas id="qrCanvas" width="1024" height="1024" aria-label="Your generated QR code"></canvas>
+              </div>
+              <div class="corner corner-a"></div>
+              <div class="corner corner-b"></div>
+            </div>
+
+            <div class="scan-note">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.7-3 8.1-7 10-4-1.9-7-5.3-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
+              <div><strong>Built to scan</strong><span>High error correction keeps your code reliable with a logo.</span></div>
+            </div>
+
+            <div class="download-row">
+              <select id="downloadSize" aria-label="Download resolution">
+                <option value="1024">1024 px</option>
+                <option value="2048">2048 px</option>
+                <option value="512">512 px</option>
+              </select>
+              <button class="download-button" id="downloadButton" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+                Download PNG
+              </button>
+            </div>
+            <p class="privacy-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2M5 10h14v11H5z"/></svg> Your logo never leaves this device.</p>
+          </aside>
+        </section>
+      </main>
+
+      <footer>
+        <span>Made for ideas worth sharing.</span>
+        <span>markQR · private by design</span>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Your QR code is ready</div>
+  </body>
+</html>
